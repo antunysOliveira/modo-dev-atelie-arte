@@ -20,12 +20,13 @@
   ],
   "scripts": {
     "build": "tsc",
+    "prepare": "tsc",
     "atelie": "node src/cli.ts",
     "tipos": "tsc -p tsconfig.testes.json",
     "test": "vitest run"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.18"
   },
   "dependencies": {
     "@resvg/resvg-js": "2.6.2",
