@@ -25,7 +25,7 @@ const FOLGA = 0.99
 const larguras = new Map<string, Promise<number>>()
 
 /** Largura do texto em uma linha, para fonte de 1 px. Usa o mesmo motor que desenha. */
-function medir(texto: string, fonte: Fonte, espacamento: number): Promise<number> {
+export function medir(texto: string, fonte: Fonte, espacamento = 0): Promise<number> {
   const chave = JSON.stringify([fonte.arquivo.href, espacamento, texto])
   let largura = larguras.get(chave)
   if (!largura) {

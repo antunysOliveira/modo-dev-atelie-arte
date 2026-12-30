@@ -27,9 +27,12 @@ export interface Fonte {
 export interface Paleta {
   fundo: string
   superficie: string
+  borda: string
   texto: string
   textoSuave: string
   destaque: string
+  /** Tom mais claro do destaque, para gradientes. */
+  destaqueClaro: string
 }
 
 /** Identidade de uma marca. */
@@ -39,9 +42,10 @@ export interface Tema {
   /** Código BCP 47, como "pt-BR". */
   idioma: string
   cores: { escura: Paleta; clara: Paleta }
-  fontes: { titulo: Fonte; corpo: Fonte; mono: Fonte }
-  /** PNG quadrado. Sem ele, a receita usa só o nome. */
-  logo?: URL
+  /** `impacto` é a mais pesada, para chamadas. */
+  fontes: { titulo: Fonte; impacto: Fonte; corpo: Fonte; mono: Fonte }
+  /** PNG quadrado. Sem ele, a receita usa só o nome. `placa` é a cor de fundo, para logo que some no escuro. */
+  logo?: { arquivo: URL; placa?: string }
 }
 
 interface ReceitaBase<Dados, Entrada> {

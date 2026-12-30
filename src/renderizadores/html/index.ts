@@ -4,7 +4,7 @@ import type { No } from './no.ts'
 import { paraSvg } from './svg.ts'
 
 export { el, type Estilo, type No } from './no.ts'
-export { ajustarTexto, type TextoAjustado } from './texto.ts'
+export { ajustarTexto, medir, type TextoAjustado } from './texto.ts'
 
 export interface EntradaHtml {
   arvore: No

@@ -37,6 +37,8 @@ Cada receita aponta para o seu renderizador. O núcleo só repassa o que `montar
 - Título de até 45 caracteres. A fonte diminui até 52 px; se não couber, dá erro.
 - `destaque` é obrigatório no template `tipografico` e precisa aparecer no título.
 - Campo desconhecido é erro, para pegar digitação errada.
+- Template `chamada` (etapa 3): segue o estilo dos banners que já existiam no Modo Dev, com selo, ondas e painéis luminosos. Só existe na variação escura. Objetos 3D realistas ficam fora; pediriam outro renderizador ou imagens prontas.
+- Os contratos de tema ganharam `borda`, `destaqueClaro`, a fonte `impacto` e a `placa` do logo. O motor não mudou.
 
 ## Fora do escopo
 

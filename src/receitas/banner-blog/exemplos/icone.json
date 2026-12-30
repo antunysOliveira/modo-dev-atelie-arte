@@ -1,0 +1,12 @@
+{
+  "receita": "banner-blog",
+  "tema": "health-insurance",
+  "tamanho": { "largura": 1200, "altura": 630 },
+  "dados": {
+    "template": "icone",
+    "titulo": "Premium vs. Copay",
+    "subtitulo": "What you pay every month and what you pay per visit",
+    "icone": "shield-plus",
+    "variacao": "clara"
+  }
+}

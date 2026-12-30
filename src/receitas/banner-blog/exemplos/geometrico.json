@@ -1,0 +1,12 @@
+{
+  "receita": "banner-blog",
+  "tema": "auto-insurance",
+  "tamanho": { "largura": 1200, "altura": 630 },
+  "dados": {
+    "template": "geometrico",
+    "titulo": "How Car Insurance Deductibles Work",
+    "subtitulo": "What you pay before coverage starts",
+    "icone": "car",
+    "variacao": "escura"
+  }
+}

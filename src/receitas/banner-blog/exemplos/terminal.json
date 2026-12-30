@@ -1,0 +1,12 @@
+{
+  "receita": "banner-blog",
+  "tema": "mododev",
+  "tamanho": { "largura": 1200, "altura": 630 },
+  "dados": {
+    "template": "terminal",
+    "titulo": "Automatize tarefas com Claude Code",
+    "subtitulo": "Guia prático no terminal",
+    "icone": "terminal",
+    "variacao": "escura"
+  }
+}

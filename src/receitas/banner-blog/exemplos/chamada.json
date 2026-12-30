@@ -1,0 +1,13 @@
+{
+  "receita": "banner-blog",
+  "tema": "mododev",
+  "tamanho": { "largura": 1200, "altura": 630 },
+  "dados": {
+    "template": "chamada",
+    "titulo": "Tradutor de Binário",
+    "selo": "Grátis",
+    "subtitulo": "Texto para binário e binário para texto na hora!",
+    "icone": "arrow-down",
+    "paineis": ["Oi", "01001111 01101001"]
+  }
+}

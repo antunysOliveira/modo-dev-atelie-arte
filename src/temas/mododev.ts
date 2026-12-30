@@ -1,6 +1,5 @@
 import type { Tema } from '../nucleo/contratos.ts'
-
-const fonte = (nome: string) => new URL(`../../fontes/${nome}.woff2`, import.meta.url)
+import { fontesPadrao } from './fontes.ts'
 
 export const mododev: Tema = {
   id: 'mododev',
@@ -10,22 +9,22 @@ export const mododev: Tema = {
     escura: {
       fundo: '#0d0d0d',
       superficie: '#181818',
+      borda: '#2e2e2e',
       texto: '#f2f2f2',
       textoSuave: '#989898',
       destaque: '#f1683b',
+      destaqueClaro: '#ff932a',
     },
     clara: {
       fundo: '#f4f2f0',
       superficie: '#ffffff',
+      borda: '#dcd7d2',
       texto: '#0d0d0d',
       textoSuave: '#5c5855',
       destaque: '#bf3c17',
+      destaqueClaro: '#f1683b',
     },
   },
-  fontes: {
-    titulo: { familia: 'Sora', peso: 700, arquivo: fonte('sora-700') },
-    corpo: { familia: 'Manrope', peso: 500, arquivo: fonte('manrope-500') },
-    mono: { familia: 'JetBrains Mono', peso: 400, arquivo: fonte('jetbrains-mono-400') },
-  },
-  logo: new URL('../../logos/mododev.png', import.meta.url),
+  fontes: fontesPadrao,
+  logo: { arquivo: new URL('../../logos/mododev.png', import.meta.url), placa: '#ffffff' },
 }
