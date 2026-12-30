@@ -1,0 +1,12 @@
+{
+  "receita": "banner-blog",
+  "tema": "mododev",
+  "tamanho": { "largura": 1200, "altura": 630 },
+  "dados": {
+    "template": "tipografico",
+    "titulo": "Engenharia de prompt ainda importa?",
+    "destaque": "importa",
+    "subtitulo": "O que muda com modelos mais novos",
+    "variacao": "escura"
+  }
+}

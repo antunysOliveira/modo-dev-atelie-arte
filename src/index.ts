@@ -1,0 +1,5 @@
+export type * from './nucleo/contratos.ts'
+export { ErroPedido, type Problema } from './nucleo/erros.ts'
+export { criarMotor, type Motor } from './nucleo/motor.ts'
+export { receitas, temas } from './padrao.ts'
+export * from './renderizadores/html/index.ts'
